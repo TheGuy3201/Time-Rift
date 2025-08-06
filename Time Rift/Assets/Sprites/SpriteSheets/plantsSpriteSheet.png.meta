@@ -1,0 +1,1248 @@
+fileFormatVersion: 2
+guid: 12c3a22774d57d149a86fce86338c7e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1601279971792007884
+    second: plantsSpriteSheet_0
+  - first:
+      213: 5756828629999120521
+    second: plantsSpriteSheet_1
+  - first:
+      213: -8972444874170874603
+    second: plantsSpriteSheet_2
+  - first:
+      213: 7501031367700526815
+    second: plantsSpriteSheet_3
+  - first:
+      213: 7864413783594045102
+    second: plantsSpriteSheet_4
+  - first:
+      213: 8518958092412299780
+    second: plantsSpriteSheet_5
+  - first:
+      213: -5187216066341571527
+    second: plantsSpriteSheet_6
+  - first:
+      213: -9124934672822030043
+    second: plantsSpriteSheet_7
+  - first:
+      213: 1385481833196950285
+    second: plantsSpriteSheet_8
+  - first:
+      213: -5899632009465828835
+    second: plantsSpriteSheet_9
+  - first:
+      213: 2472267727903848455
+    second: plantsSpriteSheet_10
+  - first:
+      213: -3556549627490623715
+    second: plantsSpriteSheet_11
+  - first:
+      213: -7223732218476981198
+    second: plantsSpriteSheet_12
+  - first:
+      213: -3252774458605057660
+    second: plantsSpriteSheet_13
+  - first:
+      213: -5602543512764840327
+    second: plantsSpriteSheet_14
+  - first:
+      213: 5177466054342332822
+    second: plantsSpriteSheet_15
+  - first:
+      213: -4045984953352909849
+    second: plantsSpriteSheet_16
+  - first:
+      213: -3719696890707320878
+    second: plantsSpriteSheet_17
+  - first:
+      213: -3413743772158061990
+    second: plantsSpriteSheet_18
+  - first:
+      213: -784681482823772983
+    second: plantsSpriteSheet_19
+  - first:
+      213: -2291552567941828237
+    second: plantsSpriteSheet_20
+  - first:
+      213: 7502603504349776920
+    second: plantsSpriteSheet_21
+  - first:
+      213: -3395261526467849696
+    second: plantsSpriteSheet_22
+  - first:
+      213: -7979039674790028020
+    second: plantsSpriteSheet_23
+  - first:
+      213: -6092169190918082042
+    second: plantsSpriteSheet_24
+  - first:
+      213: -3192267939807638103
+    second: plantsSpriteSheet_25
+  - first:
+      213: 3967030343462861621
+    second: plantsSpriteSheet_26
+  - first:
+      213: 3435027157619503827
+    second: plantsSpriteSheet_27
+  - first:
+      213: -8238077386609821934
+    second: plantsSpriteSheet_28
+  - first:
+      213: -9059904561606617372
+    second: plantsSpriteSheet_29
+  - first:
+      213: 5115770865771047181
+    second: plantsSpriteSheet_30
+  - first:
+      213: -3052699918391379728
+    second: plantsSpriteSheet_31
+  - first:
+      213: -6519522132428910311
+    second: plantsSpriteSheet_32
+  - first:
+      213: 174848249603370775
+    second: plantsSpriteSheet_33
+  - first:
+      213: -7818684722359427159
+    second: plantsSpriteSheet_34
+  - first:
+      213: 2422243920500560633
+    second: plantsSpriteSheet_35
+  - first:
+      213: -6387403634541484391
+    second: plantsSpriteSheet_36
+  - first:
+      213: 313719567380236799
+    second: plantsSpriteSheet_37
+  - first:
+      213: -834929908398703103
+    second: plantsSpriteSheet_38
+  - first:
+      213: 1418809970658470466
+    second: plantsSpriteSheet_39
+  - first:
+      213: -1237948525261344738
+    second: plantsSpriteSheet_40
+  - first:
+      213: 1387276024834589353
+    second: plantsSpriteSheet_41
+  - first:
+      213: -8086698638493539475
+    second: plantsSpriteSheet_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: plantsSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 277
+        width: 157
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c2a97ef490d434d9ee78e19a93b00b
+      internalID: -185238486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 278
+        width: 157
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c50fa357956da4c4abb37d58b01fcd87
+      internalID: -1532297916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 278
+        width: 142
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd368ebc601833f4cbb293388d7145a0
+      internalID: -1485575427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 277
+        width: 116
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c912c7c90b514a845855308d06b16fb4
+      internalID: -1760396043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 277
+        width: 174
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb892770362a044fb1a766b44e2a862
+      internalID: 751224439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 277
+        width: 63
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5f326a109ad4d4ca9c788666db0273
+      internalID: 1691932834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 277
+        width: 122
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86ac568bb32478343a73f11fa3b91a55
+      internalID: 1065310558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 193
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b3862201956f941ad8b8b1f18e52c7
+      internalID: -1099644509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 193
+        width: 60
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816753cec71a5eb40998d1bb8cde0242
+      internalID: 600673884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 194
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd178a69d26c1546a5f395de7d9a77b
+      internalID: -838935734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 193
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45763600ddd66b14cb35b4c332d932fc
+      internalID: 1742390534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 222
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5926823b7f531474bbc583878d7cc6b2
+      internalID: 748405577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 193
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89346893468f1ea428d4b95729469d67
+      internalID: -205415612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 223
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caec636cb995aea47bcf5c07edbe543c
+      internalID: -1703330174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 193
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eac8423ec6c32b41b0158caad209206
+      internalID: -1387630032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 193
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16466453c689c4f40859135dfe2249c4
+      internalID: -1701463866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 194
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c125e91048da1498d41947965134ad
+      internalID: -1222895585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 204
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c36f3e40767fe144b0b8560c03fea35
+      internalID: -1169797947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 193
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623250551526ec8499c34902ea8f09ef
+      internalID: 181962252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 193
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab3add5022bd7a42b606c12e8fa4547
+      internalID: 91521845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 193
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7fbb2a6cd4eb94297d740548db6687
+      internalID: 593053608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 205
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde896d24c321ec47b6e146da8dc30ec
+      internalID: 534470118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 193
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 122cbcf4bafa05944871846840b51217
+      internalID: -1249926202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 203
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c204b19ed909f43bd85af6c39922cc
+      internalID: -1446880167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 206
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23fb9916dc511f640ababba75cd89d68
+      internalID: -112695238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 192
+        width: 44
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80d37a0cd6e501d4086dd36268078481
+      internalID: 275956811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 193
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b828c5db26e0f814aad97cd99cb348e8
+      internalID: -1992060274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 193
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e71856cc063df434cb38109e72491e45
+      internalID: 784734829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 202
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f84ec799b049eb4db467971f49ac681
+      internalID: 1835671201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 193
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6737caf75211bf94f950f42ec5ef4968
+      internalID: 805801052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 194
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a5bf37ad12b4d4686396ef3c2612f9
+      internalID: 1461059338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 193
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f705c81fb1fce48bbfb128b418ee97
+      internalID: 1390440105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 193
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc4bcf6385268ed4cba16fd219327f70
+      internalID: -1982273671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 64
+        width: 116
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfac4b979dd56a7419962066e02191c0
+      internalID: -1804418989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 64
+        width: 109
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1193d825c33b88e4a89aaa7ae6503a36
+      internalID: 852394069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 64
+        width: 91
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75be851b3ea2c24c9a205552a6f8fae
+      internalID: -805819529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 64
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899f96be0b82f9b41931bd8cd446b457
+      internalID: 602532200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 64
+        width: 75
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8537c9548e3c33647a43d896590286cb
+      internalID: -113880418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 64
+        width: 144
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add122466ba8af84f9fd077d9165be9e
+      internalID: 150989014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 64
+        width: 116
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db16fbcb56060449a4e2f5154c9dffa
+      internalID: -699029653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 64
+        width: 112
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e98eb6d886182574cb2f99a5588079f7
+      internalID: 1498660263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 64
+        width: 117
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cc4bfb04340d774e9369c82e88912b7
+      internalID: 1002217687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantsSpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 64
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ddefc3643a110f408e11282f0d033ea
+      internalID: 1634469067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 90f8bdcb1cf41144d8bcf993ee8f3908
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      plantsSpriteSheet_0: -185238486
+      plantsSpriteSheet_1: -1532297916
+      plantsSpriteSheet_10: 1742390534
+      plantsSpriteSheet_11: 748405577
+      plantsSpriteSheet_12: -205415612
+      plantsSpriteSheet_13: -1703330174
+      plantsSpriteSheet_14: -1387630032
+      plantsSpriteSheet_15: -1701463866
+      plantsSpriteSheet_16: -1222895585
+      plantsSpriteSheet_17: -1169797947
+      plantsSpriteSheet_18: 181962252
+      plantsSpriteSheet_19: 91521845
+      plantsSpriteSheet_2: -1485575427
+      plantsSpriteSheet_20: 593053608
+      plantsSpriteSheet_21: 534470118
+      plantsSpriteSheet_22: -1249926202
+      plantsSpriteSheet_23: -1446880167
+      plantsSpriteSheet_24: -112695238
+      plantsSpriteSheet_25: 275956811
+      plantsSpriteSheet_26: -1992060274
+      plantsSpriteSheet_27: 784734829
+      plantsSpriteSheet_28: 1835671201
+      plantsSpriteSheet_29: 805801052
+      plantsSpriteSheet_3: -1760396043
+      plantsSpriteSheet_30: 1461059338
+      plantsSpriteSheet_31: 1390440105
+      plantsSpriteSheet_32: -1982273671
+      plantsSpriteSheet_33: -1804418989
+      plantsSpriteSheet_34: 852394069
+      plantsSpriteSheet_35: -805819529
+      plantsSpriteSheet_36: 602532200
+      plantsSpriteSheet_37: -113880418
+      plantsSpriteSheet_38: 150989014
+      plantsSpriteSheet_39: -699029653
+      plantsSpriteSheet_4: 751224439
+      plantsSpriteSheet_40: 1498660263
+      plantsSpriteSheet_41: 1002217687
+      plantsSpriteSheet_42: 1634469067
+      plantsSpriteSheet_5: 1691932834
+      plantsSpriteSheet_6: 1065310558
+      plantsSpriteSheet_7: -1099644509
+      plantsSpriteSheet_8: 600673884
+      plantsSpriteSheet_9: -838935734
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

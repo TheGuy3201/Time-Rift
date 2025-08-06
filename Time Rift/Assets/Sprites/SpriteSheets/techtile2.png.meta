@@ -1,0 +1,568 @@
+fileFormatVersion: 2
+guid: ffc52c0bb759e8b49a620170d091124d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2760322640853140903
+    second: techtile2_0
+  - first:
+      213: -7588346198872965455
+    second: techtile2_1
+  - first:
+      213: -161346395238895
+    second: techtile2_2
+  - first:
+      213: -2861215648625266150
+    second: techtile2_3
+  - first:
+      213: -2127683957756645765
+    second: techtile2_4
+  - first:
+      213: 1807995694698643143
+    second: techtile2_5
+  - first:
+      213: 5474243430069756178
+    second: techtile2_6
+  - first:
+      213: 572878263547929185
+    second: techtile2_7
+  - first:
+      213: -4949183884554007832
+    second: techtile2_8
+  - first:
+      213: -7903507382161288017
+    second: techtile2_9
+  - first:
+      213: -3414526238947387960
+    second: techtile2_10
+  - first:
+      213: -3095831652441617165
+    second: techtile2_11
+  - first:
+      213: -9170474076892390104
+    second: techtile2_12
+  - first:
+      213: 1409371761710390925
+    second: techtile2_13
+  - first:
+      213: -4199414332916048788
+    second: techtile2_14
+  - first:
+      213: 6740790759467055381
+    second: techtile2_15
+  - first:
+      213: -7961660209937158533
+    second: techtile2_16
+  - first:
+      213: 5238583591830283010
+    second: techtile2_17
+  - first:
+      213: -8860584278690328214
+    second: techtile2_18
+  - first:
+      213: -536144168032809926
+    second: techtile2_19
+  - first:
+      213: -2387507182407512794
+    second: techtile2_20
+  - first:
+      213: 6913771244525185441
+    second: techtile2_21
+  - first:
+      213: -3380245203057894163
+    second: techtile2_22
+  - first:
+      213: 4469705380438686334
+    second: techtile2_23
+  - first:
+      213: 872090024554708194
+    second: techtile2_24
+  - first:
+      213: -4657999491939556991
+    second: techtile2_25
+  - first:
+      213: 168945119702728816
+    second: techtile2_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 6
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: techtile2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95afa76de2d51b9d0800000000000000
+      internalID: -2760322640853140903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 108
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bebd7f3657c0b690800000000000000
+      internalID: -7588346198872965455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 108
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e0d6d914d6ffff0800000000000000
+      internalID: -161346395238895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 108
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12f6e5e68bea48d0800000000000000
+      internalID: -2861215648625266150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_4
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 108
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e2e9f96b2f872e0800000000000000
+      internalID: -2127683957756645765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ceb2f1518a471910800000000000000
+      internalID: 1807995694698643143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_6
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 80
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211e257556b68fb40800000000000000
+      internalID: 5474243430069756178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_7
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 80
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1622156deb543f700800000000000000
+      internalID: 572878263547929185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_8
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 81
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea02199a77f05bb0800000000000000
+      internalID: -4949183884554007832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_9
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 80
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4599619e9115290800000000000000
+      internalID: -7903507382161288017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c55a430a7a2d90d0800000000000000
+      internalID: -3414526238947387960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_11
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 56
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc8ec7b3856905d0800000000000000
+      internalID: -3095831652441617165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_12
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 56
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d96e01a6eebb080800000000000000
+      internalID: -9170474076892390104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_13
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 55
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ed63d66281f8310800000000000000
+      internalID: 1409371761710390925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: techtile2_14
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 55
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cdad5e9eea8b5c0800000000000000
+      internalID: -4199414332916048788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7d3ad5d8bbb0ab447b7ed1c64b5de633
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      techtile2_0: -2760322640853140903
+      techtile2_1: -7588346198872965455
+      techtile2_10: -3414526238947387960
+      techtile2_11: -3095831652441617165
+      techtile2_12: -9170474076892390104
+      techtile2_13: 1409371761710390925
+      techtile2_14: -4199414332916048788
+      techtile2_15: 6740790759467055381
+      techtile2_16: -7961660209937158533
+      techtile2_17: 5238583591830283010
+      techtile2_18: -8860584278690328214
+      techtile2_19: -536144168032809926
+      techtile2_2: -161346395238895
+      techtile2_20: -2387507182407512794
+      techtile2_21: 6913771244525185441
+      techtile2_22: -3380245203057894163
+      techtile2_23: 4469705380438686334
+      techtile2_24: 872090024554708194
+      techtile2_25: -4657999491939556991
+      techtile2_26: 168945119702728816
+      techtile2_3: -2861215648625266150
+      techtile2_4: -2127683957756645765
+      techtile2_5: 1807995694698643143
+      techtile2_6: 5474243430069756178
+      techtile2_7: 572878263547929185
+      techtile2_8: -4949183884554007832
+      techtile2_9: -7903507382161288017
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

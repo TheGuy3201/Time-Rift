@@ -12,7 +12,8 @@ public class EnemyType : ScriptableObject
     {
         Archer,
         Rifter,
-        StormSoldier
+        StormSoldier,
+        Colosus
     }
     [Tooltip("Select enemy type")]
     public TypeOfEnemy type;

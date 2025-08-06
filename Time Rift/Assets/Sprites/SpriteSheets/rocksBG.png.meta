@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: e63755b67fb0a5a4697610ccb76f7901
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5101712124016535002
+    second: rocksBG_0
+  - first:
+      213: -2624375658306866771
+    second: rocksBG_1
+  - first:
+      213: 1251206762684632017
+    second: rocksBG_2
+  - first:
+      213: -8339146853086405819
+    second: rocksBG_3
+  - first:
+      213: -871648481461853051
+    second: rocksBG_4
+  - first:
+      213: 8994431220188978692
+    second: rocksBG_5
+  - first:
+      213: 6539965858973771288
+    second: rocksBG_6
+  - first:
+      213: -8195742145074653891
+    second: rocksBG_7
+  - first:
+      213: 8829955580271761383
+    second: rocksBG_8
+  - first:
+      213: -6612285014501881666
+    second: rocksBG_9
+  - first:
+      213: -462935664120386427
+    second: rocksBG_10
+  - first:
+      213: 3865215961360962989
+    second: rocksBG_11
+  - first:
+      213: 7375106144734271789
+    second: rocksBG_12
+  - first:
+      213: 6246665091917847926
+    second: rocksBG_13
+  - first:
+      213: 2451056871049251218
+    second: rocksBG_14
+  - first:
+      213: 3301479414914166915
+    second: rocksBG_15
+  - first:
+      213: -4099469773579603244
+    second: rocksBG_16
+  - first:
+      213: 1554984480010296682
+    second: rocksBG_17
+  - first:
+      213: 4815865240570283575
+    second: rocksBG_18
+  - first:
+      213: -4013269986706773237
+    second: rocksBG_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocksBG_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 807
+        width: 246
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 737a8a0bd5689fe42b59de5ec481fe9c
+      internalID: 63439856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_1
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 807
+        width: 176
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd394f47390df4240a8cb135f0795a23
+      internalID: -1360657259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_2
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 807
+        width: 98
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ebc312eb0fd7ea4f99a722aefdb0310
+      internalID: -1473375769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_3
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 807
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034fe40e1041ee94990a07da08fd5a2a
+      internalID: 1695667412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_4
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 807
+        width: 49
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ece4782d5db0bc419e1d4cd021e5b0a
+      internalID: 1451667118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 606
+        width: 386
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e60e22833dcfc941aae06a5aaaf2e1f
+      internalID: 715676267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_6
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 606
+        width: 284
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f921e4a5624a34ead6d99a4bf67d74
+      internalID: -1393546820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_7
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 606
+        width: 137
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a173cb3cc1d714db9d6590e28eb777
+      internalID: 1309171065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_8
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 606
+        width: 105
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4af1d27460383b141ae81368d916025e
+      internalID: -441519342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_9
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 606
+        width: 56
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca9f698cd6152b64a9871b98782b4027
+      internalID: -808662564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 314
+        width: 344
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f45d98d5255242439279ccdb5656437
+      internalID: -1237462951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_11
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 313
+        width: 271
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8148056a528c4d74ca1f2932acec9bc4
+      internalID: 1530090779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_12
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 313
+        width: 182
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 689fb8255f1b6064ca1cad0d64b5d92e
+      internalID: -858940559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_13
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 315
+        width: 130
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a6cbfb4b3b6dc4c9f56259adc13db1
+      internalID: 740967832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_14
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 313
+        width: 87
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33199c88207dbc4191a91536e6e7bcb
+      internalID: 2116625040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_15
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 67
+        width: 409
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9d5497b3297424da66e66fd491288f
+      internalID: 2131065766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_16
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 69
+        width: 295
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 188c0397f33849d4082a19b0bb106cc4
+      internalID: -996910023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_17
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 68
+        width: 165
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e9d8ef773f3954ba1f2c0e12323003
+      internalID: 768665910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_18
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 67
+        width: 161
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7d2cd0dd4adf64fa04dda7a382ca16
+      internalID: 156612738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocksBG_19
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 69
+        width: 81
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46388ad1e515a234cb64491bbaef08ff
+      internalID: -1094559539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d56308b102d886c49b6b7a9e95fe3468
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocksBG_0: 63439856
+      rocksBG_1: -1360657259
+      rocksBG_10: -1237462951
+      rocksBG_11: 1530090779
+      rocksBG_12: -858940559
+      rocksBG_13: 740967832
+      rocksBG_14: 2116625040
+      rocksBG_15: 2131065766
+      rocksBG_16: -996910023
+      rocksBG_17: 768665910
+      rocksBG_18: 156612738
+      rocksBG_19: -1094559539
+      rocksBG_2: -1473375769
+      rocksBG_3: 1695667412
+      rocksBG_4: 1451667118
+      rocksBG_5: 715676267
+      rocksBG_6: -1393546820
+      rocksBG_7: 1309171065
+      rocksBG_8: -441519342
+      rocksBG_9: -808662564
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

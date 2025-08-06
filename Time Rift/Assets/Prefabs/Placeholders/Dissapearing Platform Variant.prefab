@@ -10,15 +10,31 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5404541350640397035, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_Color.b
-      value: 0.3962264
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5404541350640397035, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_Color.g
-      value: 0.02616584
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5404541350640397035, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_Color.r
-      value: 0.28638092
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5617206000833700927, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
+      propertyPath: m_Size.x
+      value: 4.0101137
+      objectReference: {fileID: 0}
+    - target: {fileID: 5617206000833700927, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
+      propertyPath: m_Size.y
+      value: 3.927599
+      objectReference: {fileID: 0}
+    - target: {fileID: 5617206000833700927, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.0051016808
+      objectReference: {fileID: 0}
+    - target: {fileID: 5617206000833700927, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.047221184
       objectReference: {fileID: 0}
     - target: {fileID: 5887928447391833861, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_Name
@@ -30,19 +46,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8655043709196982409, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_LocalScale.x
-      value: 33.821526
+      value: 5.3642187
+      objectReference: {fileID: 0}
+    - target: {fileID: 8655043709196982409, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4221
       objectReference: {fileID: 0}
     - target: {fileID: 8655043709196982409, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -81.9143
+      value: 129.2
       objectReference: {fileID: 0}
     - target: {fileID: 8655043709196982409, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -96.76603
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 8655043709196982409, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 10
+      value: 10.436224
       objectReference: {fileID: 0}
     - target: {fileID: 8655043709196982409, guid: d61774ee11e78f9468930bdfef157c1f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -103,3 +123,4 @@ MonoBehaviour:
   damageFrequency: 2
   damageAmount: 5
   EDisplay: {fileID: 0}
+  ConnectedDoor: {fileID: 0}

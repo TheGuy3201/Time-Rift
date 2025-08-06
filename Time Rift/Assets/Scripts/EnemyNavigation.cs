@@ -137,8 +137,8 @@ public class EnemyNavigation : MonoBehaviour
                 health = 145f;
                 minChaseDistance = 12f;
                 maxChaseDistance = 30f;
-                dmg = 32;
-                
+                dmg = 28;
+
                 break;
             case EnemyType.TypeOfEnemy.StormSoldier:
                 // StormSoldier specific settings
@@ -149,14 +149,25 @@ public class EnemyNavigation : MonoBehaviour
                 health = 200f;
                 minChaseDistance = 14f;
                 maxChaseDistance = 20f;
-                dmg = 27;
-                
+                dmg = 25;
+
                 // Add StormSoldier-specific components
                 var spriteSkin = gameObject.GetComponentInChildren<SpriteSkin>();
                 if (spriteSkin != null && !spriteSkin.autoRebind)
                 {
                     spriteSkin.SetRootBone(rootBone);
                 }
+                break;
+            case EnemyType.TypeOfEnemy.Colosus:
+                // Colosus specific settings
+                bulletSpeed = 25f;
+                bulletLife = 20f;
+                speed = 200f;
+                attackSpeed = 0.5f;
+                health = 700f;
+                minChaseDistance = 20f;
+                maxChaseDistance = 100f;
+                dmg = 28f;
                 break;
         }
         spriteRenderer.sprite = enemyType.characterSprite;
@@ -246,6 +257,13 @@ public class EnemyNavigation : MonoBehaviour
         rbBullet.gameObject.GetComponent<BulletController>().DamageAmount = dmg;
         rbBullet.gameObject.GetComponent<BulletController>().audioName = shootAudioName;
         rbBullet.gameObject.GetComponent<SpriteRenderer>().sprite = enemyType.bulletSprite;
+
+        // Set bullet scale for Colosus enemies
+        if (enemyType.type == EnemyType.TypeOfEnemy.Colosus)
+        {
+            rbBullet.gameObject.GetComponent<BulletController>().bulletScale = 1.8f;
+            rbBullet.transform.localScale = Vector3.one * 1.8f;
+        }
 
         if (isLookingRight)
         {

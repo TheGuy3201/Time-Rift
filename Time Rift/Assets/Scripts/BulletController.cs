@@ -3,11 +3,18 @@ using UnityEngine;
 public class BulletController : MonoBehaviour
 {
     public float DamageAmount;
-    public string audioName = "BlastPistolSFX"; 
+    public string audioName = "BlastPistolSFX";
+    public float bulletScale = 1f;
 
     private void Start()
     {
         AudioManager.Play(audioName);
+        
+        // Apply bullet scale
+        if (bulletScale != 1f)
+        {
+            transform.localScale = Vector3.one * bulletScale;
+        }
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {

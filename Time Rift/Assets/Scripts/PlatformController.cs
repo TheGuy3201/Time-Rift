@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -16,6 +17,8 @@ public class PlatformController : MonoBehaviour
     [SerializeField] float damageAmount = 5f;
 
     [SerializeField] GameObject EDisplay;
+
+    [SerializeField] GameObject ConnectedDoor;
 
     GameObject captureObject;
     float originX;
@@ -53,16 +56,27 @@ public class PlatformController : MonoBehaviour
         {
             if (player.GetComponent<PlayerController>().keyCount > 0)
             {
-                player.GetComponent<PlayerController>().keyCount--;
-                player.GetComponent<PlayerController>().keyCountDisplay.GetComponent<TextMeshProUGUI>().text = player.GetComponent<PlayerController>().keyCount + "";
                 if (childAnimator != null)
                 {
-                    childAnimator.SetBool("IsInteracting", true);
+                        childAnimator.SetBool("IsInteracting", true);
                 }
-                SetPlatformAppearance(true);
-                //trigger door open code, temp is delete gameobject
-                //Destroy(other.gameObject);
+
+                if (ConnectedDoor != null)
+                {
+                    // Open the connected door
+                    ConnectedDoor.SetActive(false);
+                    Debug.Log("Door opened");
+                }
+                else
+                {
+                    player.GetComponent<PlayerController>().keyCount--;
+                    player.GetComponent<PlayerController>().keyCountDisplay.GetComponent<TextMeshProUGUI>().text = player.GetComponent<PlayerController>().keyCount + "";
+
+                    SetPlatformAppearance(true);
+                }
+                
             }
+            
             else
             {
                 Debug.Log("You need a key to open this door");

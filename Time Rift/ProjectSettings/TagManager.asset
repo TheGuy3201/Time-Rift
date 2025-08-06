@@ -53,6 +53,21 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 584096593
+    locked: 0
+  - name: Midground
+    uniqueID: 3772867363
+    locked: 0
+  - name: Foreground
+    uniqueID: 2157711407
+    locked: 0
+  - name: Folliage
+    uniqueID: 1922891459
+    locked: 0
+  - name: Ground
+    uniqueID: 2922950635
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0

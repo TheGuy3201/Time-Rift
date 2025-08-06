@@ -48,6 +48,8 @@ public class PlayerController : MonoBehaviour
     private bool isReloading = false;
     private float lastFireTime = 0f;
 
+    private bool devMode = false; // Set to true for development purposes
+
     public Sprite bulletSprite;
 
     public bool IsGrounded
@@ -86,6 +88,7 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+
         //------PLAYER-MOVEMENT-------//
         // Get Horizontal Input
         float movementDirection = Input.GetAxis("Horizontal");
@@ -122,7 +125,7 @@ public class PlayerController : MonoBehaviour
 
         //Get mousePosition
         Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        
+
         mousePosition.z = 0;
 
         //Calculate Direction vector
@@ -134,7 +137,7 @@ public class PlayerController : MonoBehaviour
             Quaternion rotation = Quaternion.FromToRotation(barrel.right, direction);
             barrel.rotation = rotation * barrel.rotation;
         }
-        else if (!isLookingRight) 
+        else if (!isLookingRight)
         {
             Quaternion rotation = Quaternion.FromToRotation(-barrel.right, direction);
             barrel.rotation = rotation * barrel.rotation;
@@ -162,17 +165,25 @@ public class PlayerController : MonoBehaviour
         {
             FireCannon();
         }
-        else if(Input.GetKey(KeyCode.Mouse0) && IsFullAuto && Time.time >= lastFireTime + fireRate)
+        else if (Input.GetKey(KeyCode.Mouse0) && IsFullAuto && Time.time >= lastFireTime + fireRate)
         {
             FireCannon();
             lastFireTime = Time.time;
         }
 
+
         // Reload only when R is pressed, ammo is not full, and not already reloading
-            if (Input.GetKeyDown(KeyCode.R) && currentAmmo < ammoCapacity && !isReloading)
-            {
-                StartCoroutine(ReloadCoroutine());
-            }
+        if (Input.GetKeyDown(KeyCode.R) && currentAmmo < ammoCapacity && !isReloading)
+        {
+            StartCoroutine(ReloadCoroutine());
+        }
+        
+        if(Input.GetKeyDown(KeyCode.Backspace))
+        {
+            devMode = true; // Enable dev mode
+            Debug.Log("Dev mode enabled");
+            healthAmount = 999999999f; // Reset health for testing
+        }
     }
 
     private System.Collections.IEnumerator ReloadCoroutine()
@@ -232,7 +243,8 @@ public class PlayerController : MonoBehaviour
         healthAmount += healingAmount;
         
         // Clamp health to maximum
-        if (healthAmount > 100)
+        
+        if (healthAmount > 100 && !devMode)
         {
             healthAmount = 100;
         }

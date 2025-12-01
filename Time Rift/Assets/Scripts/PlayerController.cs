@@ -231,8 +231,6 @@ public class PlayerController : MonoBehaviour
 
         if (healthAmount <= 0)
         {
-            Debug.Log("You have died oof");
-
             SceneManager.LoadScene("MainMenu");
         }
     }

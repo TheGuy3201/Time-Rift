@@ -4,7 +4,6 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using Unity.VisualScripting;
-using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -19,6 +18,8 @@ public class PlatformController : MonoBehaviour
     [SerializeField] GameObject EDisplay;
 
     [SerializeField] GameObject ConnectedDoor;
+
+    LevelLoader levelLoader;
 
     GameObject captureObject;
     float originX;
@@ -45,6 +46,14 @@ public class PlatformController : MonoBehaviour
             platformsA = GameObject.FindGameObjectsWithTag("AppearPlatform");
             SetPlatformAppearance(false);
         }
+        if(this.gameObject.CompareTag("Finish"))
+        {
+            levelLoader = FindFirstObjectByType<LevelLoader>();
+        }
+        {
+            EDisplay.SetActive(false);
+            playerInTestAppearanceTrigger = false;
+        }
     }
 
     private void Update()
@@ -64,9 +73,7 @@ public class PlatformController : MonoBehaviour
                 if (ConnectedDoor != null)
                 {
                     // Open the connected door
-                    ConnectedDoor.SetActive(false);
-                    Debug.Log("Door opened");
-                }
+                    ConnectedDoor.SetActive(false);                }
                 else
                 {
                     player.GetComponent<PlayerController>().keyCount--;
@@ -75,11 +82,6 @@ public class PlatformController : MonoBehaviour
                     SetPlatformAppearance(true);
                 }
                 
-            }
-            
-            else
-            {
-                Debug.Log("You need a key to open this door");
             }
             childAnimator.SetBool("IsInteracting", false);
 
@@ -97,13 +99,9 @@ public class PlatformController : MonoBehaviour
                 collision.transform.SetParent(transform);
                 collision.transform.localScale = originalScale; // Preserve player's original scale
             }
-            if (this.gameObject.CompareTag("ForestFinish"))
+            if (this.gameObject.CompareTag("Finish"))
             {
-                SceneManager.LoadScene("Corrupted Caverns");
-            }
-            if (this.gameObject.CompareTag("Cavern Finish"))
-            {
-                SceneManager.LoadScene("San Valencia");
+                levelLoader.LoadNextLevel();
             }
             if (this.gameObject.CompareTag("Dissapear"))
             {
@@ -166,7 +164,6 @@ public class PlatformController : MonoBehaviour
         foreach (GameObject g in platformsA)
         {
             g.SetActive(isAppear);
-            //Debug.Log(g.activeSelf);
         }
     }
 

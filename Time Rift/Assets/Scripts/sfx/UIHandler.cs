@@ -1,5 +1,4 @@
 using TMPro;
-using UnityEditor.SearchService;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -86,21 +85,6 @@ public class UIHandler : MonoBehaviour
 
         OkButtonHandler();
     }
-
-    /*public void CancelButtonHandler() 
-    {
-        //update mixer manager value
-        mixerMngr.SetMasterVolume(ogMasterVol);
-        mixerMngr.SetMusicVolume(ogMusicVol);
-        mixerMngr.SetSFXVolume(ogSfxVol);
-
-        //reset slider ui to original
-        masterVolSLDR.value = ogMasterVol;
-        musicVolSLDR.value = ogMusicVol;
-        sfxVolSLDR.value = ogSfxVol;
-
-        panel.SetActive(false);
-    }*/
 
     private void Update()
     {

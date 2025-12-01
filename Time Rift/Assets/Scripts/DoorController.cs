@@ -29,12 +29,10 @@ public class DoorController : MonoBehaviour
     private void StartOpen()
     {
         StartCoroutine(OpenDoor());
-        Debug.Log("Opening...");
     }
     private void StartClose()
     {
         StartCoroutine(CloseDoor());
-        Debug.Log("Closing...");
     }
 
     private IEnumerator OpenDoor()
